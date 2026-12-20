@@ -72,7 +72,7 @@ Frontend application and reusable UI/application architecture reference implemen
 
 ## Games
 
-Independent game development projects exploring gameplay programming, engine architecture, real-time systems, and interactive experiences.
+Independent game development projects exploring engine architecture, real-time systems, and interactive experiences.
 
 ### Game Projects
 
