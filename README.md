@@ -2,8 +2,6 @@
 
 **Full-Stack Software Engineer** focused on building secure, maintainable, production-minded software across application development and interactive systems.
 
----
-
 ## Applications
 
 Application development projects focused on software architecture, maintainability, security, testing, and production readiness.
