@@ -64,8 +64,6 @@ Frontend application and reusable UI/application architecture reference implemen
 | [Vue3](https://github.com/desjjoh/QuickFE-Vue3) | **Flagship / Active** | Application frontend paired with QuickAPI-NestJS, covering typed integration, secure session behavior, reusable UI architecture, accessibility, testing, and runtime delivery. |
 | [React](https://github.com/desjjoh/QuickFE-React) | **Early Development** | React and TypeScript foundation focused on reusable components, design tokens, themes, localization, routing, and accessible interaction patterns. |
 
----
-
 ## Games
 
 Independent game development projects exploring engine architecture, real-time systems, and interactive experiences.
@@ -75,8 +73,6 @@ Independent game development projects exploring engine architecture, real-time s
 | Project | Status | Focus |
 |---|---|---|
 | [Super Mario GD](https://github.com/desjjoh/QuickGame-Super-Mario-GD) | **Advanced / Active** | Godot 4.7 platformer exploring scene ownership, finite state machines, movement and jumping, animation, audio, camera behavior, and reusable gameplay architecture. |
-
----
 
 ## Engineering Focus
 
