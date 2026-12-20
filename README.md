@@ -2,8 +2,6 @@
 
 **Full-Stack Software Engineer** focused on building secure, maintainable, production-minded software across application development and interactive systems.
 
-My primary experience is in TypeScript application development with React, Vue, Node.js, NestJS, and Express, alongside cross-ecosystem work in Python/FastAPI and Java/Spring. I also explore game development through Godot, with an emphasis on gameplay architecture, real-time systems, and interactive design.
-
 ---
 
 ## Applications
