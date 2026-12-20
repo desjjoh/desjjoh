@@ -89,7 +89,3 @@ Unlike QuickReference, these projects are not tied to a common application frame
 ## Engineering Focus
 
 I am particularly interested in how strong engineering principles apply across different kinds of software. I enjoy taking requirements that are still unclear and turning them into systems with clear responsibilities, predictable behavior, and boundaries that remain easy to understand as the software grows.
-
-My work spans both application engineering and game development, with an emphasis on understanding the unique challenges of each domain rather than applying the same solutions everywhere.
-
-I care about choosing the right level of validation, testing, documentation, and operational visibility for each project. The goal is to build software that is not only functional during development, but remains understandable and dependable as it evolves.
