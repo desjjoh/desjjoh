@@ -74,10 +74,6 @@ Frontend application and reusable UI/application architecture reference implemen
 
 Independent game development projects exploring gameplay programming, engine architecture, real-time systems, and interactive experiences.
 
-These projects focus on movement, input handling, state machines, animation, audio, level design, and the architecture required to build cohesive, maintainable games.
-
-Unlike QuickReference, these projects are not tied to a common application framework or architectural template. Each game is developed according to its own technical and gameplay requirements.
-
 ### Game Projects
 
 | Project | Status | Focus |
